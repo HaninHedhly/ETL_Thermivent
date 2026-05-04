@@ -1,0 +1,393 @@
+2026-04-04 13:44:57,584 [INFO] Démarrage du Pipeline ETL complet...
+
+2026-04-04 13:44:57,584 [INFO] 
+======================================================================
+2026-04-04 13:44:57,585 [INFO]                             01_EXTRACT                         
+2026-04-04 13:44:57,585 [INFO] ======================================================================
+
+2026-04-04 13:44:58,515 [INFO] =================================================================
+2026-04-04 13:44:58,516 [INFO]   EXTRACTION — THERMIVENT + COMMUNE → CSV
+2026-04-04 13:44:58,516 [INFO] =================================================================
+2026-04-04 13:44:58,516 [INFO] 
+ Fichier : thermivent  (C:\Users\haninou\Desktop\PFE_BI\Gestion THERMIVENT\Base de données production THERMIVENT.accdb)
+2026-04-04 13:44:58,517 [INFO]   → Extraction : [Articles]
+2026-04-04 13:44:59,659 [INFO]      [Articles] — 4340 lignes, 34 colonnes
+2026-04-04 13:44:59,869 [INFO]      → raw_data\thermivent__Articles.csv
+2026-04-04 13:44:59,869 [INFO]   → Extraction : [Familles]
+2026-04-04 13:45:00,195 [INFO]      [Familles] — 202 lignes, 4 colonnes
+2026-04-04 13:45:00,333 [INFO]      → raw_data\thermivent__Familles.csv
+2026-04-04 13:45:00,333 [INFO]   → Extraction : [Modes payement]
+2026-04-04 13:45:00,668 [INFO]      [Modes payement] — 39 lignes, 32 colonnes
+2026-04-04 13:45:00,778 [INFO]      → raw_data\thermivent__Modespayement.csv
+2026-04-04 13:45:00,778 [INFO]   → Extraction : [Mouvements]
+2026-04-04 13:45:03,462 [INFO]      [Mouvements] — 36494 lignes, 44 colonnes
+2026-04-04 13:45:04,240 [INFO]      → raw_data\thermivent__Mouvements.csv
+2026-04-04 13:45:04,241 [INFO]   → Extraction : [Mouvements lignes]
+2026-04-04 13:45:18,975 [INFO]      [Mouvements lignes] — 151595 lignes, 34 colonnes
+2026-04-04 13:45:21,544 [INFO]      → raw_data\thermivent__Mouvementslignes.csv
+2026-04-04 13:45:21,545 [INFO]   → Extraction : [Ordres]
+2026-04-04 13:45:21,926 [INFO]      [Ordres] — 1999 lignes, 10 colonnes
+2026-04-04 13:45:22,373 [INFO]      → raw_data\thermivent__Ordres.csv
+2026-04-04 13:45:22,373 [INFO]   → Extraction : [Ordres commandes]
+2026-04-04 13:45:22,727 [INFO]      [Ordres commandes] — 669 lignes, 6 colonnes
+2026-04-04 13:45:22,845 [INFO]      → raw_data\thermivent__Ordrescommandes.csv
+2026-04-04 13:45:22,846 [INFO]   → Extraction : [Ordres lignes]
+2026-04-04 13:45:23,254 [INFO]      [Ordres lignes] — 4791 lignes, 7 colonnes
+2026-04-04 13:45:23,375 [INFO]      → raw_data\thermivent__Ordreslignes.csv
+2026-04-04 13:45:23,375 [INFO]   → Extraction : [Règlements]
+2026-04-04 13:45:23,928 [INFO]      [Règlements] — 10376 lignes, 13 colonnes
+2026-04-04 13:45:24,134 [INFO]      → raw_data\thermivent__Règlements.csv
+2026-04-04 13:45:24,135 [INFO]   → Extraction : [Règlements frn]
+2026-04-04 13:45:24,532 [INFO]      [Règlements frn] — 3688 lignes, 12 colonnes
+2026-04-04 13:45:24,669 [INFO]      → raw_data\thermivent__Règlementsfrn.csv
+2026-04-04 13:45:24,670 [INFO]   → Extraction : [Sous-familles]
+2026-04-04 13:45:25,010 [INFO]      [Sous-familles] — 57 lignes, 3 colonnes
+2026-04-04 13:45:25,112 [INFO]      → raw_data\thermivent__Sousfamilles.csv
+2026-04-04 13:45:25,112 [INFO] 
+ Fichier : commune  (C:\Users\haninou\Desktop\PFE_BI\Gestion THERMIVENT\Base de données production COMMUNE.accdb)
+2026-04-04 13:45:25,113 [INFO]   → Extraction : [Activités clients]
+2026-04-04 13:45:25,456 [INFO]      [Activités clients] — 4 lignes, 2 colonnes
+2026-04-04 13:45:25,579 [INFO]      → raw_data\commune__Activitésclients.csv
+2026-04-04 13:45:25,579 [INFO]   → Extraction : [Clients]
+2026-04-04 13:45:25,976 [INFO]      [Clients] — 945 lignes, 37 colonnes
+2026-04-04 13:45:26,106 [INFO]      → raw_data\commune__Clients.csv
+2026-04-04 13:45:26,107 [INFO]   → Extraction : [Familles clients]
+2026-04-04 13:45:26,447 [INFO]      [Familles clients] — 5 lignes, 2 colonnes
+2026-04-04 13:45:26,575 [INFO]      → raw_data\commune__Famillesclients.csv
+2026-04-04 13:45:26,575 [INFO]   → Extraction : [Familles fournisseurs]
+2026-04-04 13:45:26,878 [INFO]      [Familles fournisseurs] — 3 lignes, 2 colonnes
+2026-04-04 13:45:27,002 [INFO]      → raw_data\commune__Famillesfournisseurs.csv
+2026-04-04 13:45:27,002 [INFO]   → Extraction : [Fournisseurs]
+2026-04-04 13:45:27,336 [INFO]      [Fournisseurs] — 327 lignes, 23 colonnes
+2026-04-04 13:45:27,459 [INFO]      → raw_data\commune__Fournisseurs.csv
+2026-04-04 13:45:27,460 [INFO]   → Extraction : [Régions clients]
+2026-04-04 13:45:27,766 [INFO]      [Régions clients] — 27 lignes, 2 colonnes
+2026-04-04 13:45:27,879 [INFO]      → raw_data\commune__Régionsclients.csv
+2026-04-04 13:45:27,879 [INFO] 
+=================================================================
+2026-04-04 13:45:27,879 [INFO]   RÉSUMÉ EXTRACTION
+2026-04-04 13:45:27,880 [INFO] =================================================================
+2026-04-04 13:45:27,880 [INFO]    thermivent/Articles — 4340 lignes — OK
+2026-04-04 13:45:27,880 [INFO]    thermivent/Familles — 202 lignes — OK
+2026-04-04 13:45:27,880 [INFO]    thermivent/Modes payement — 39 lignes — OK
+2026-04-04 13:45:27,880 [INFO]    thermivent/Mouvements — 36494 lignes — OK
+2026-04-04 13:45:27,881 [INFO]    thermivent/Mouvements lignes — 151595 lignes — OK
+2026-04-04 13:45:27,881 [INFO]    thermivent/Ordres — 1999 lignes — OK
+2026-04-04 13:45:27,881 [INFO]    thermivent/Ordres commandes — 669 lignes — OK
+2026-04-04 13:45:27,881 [INFO]    thermivent/Ordres lignes — 4791 lignes — OK
+2026-04-04 13:45:27,882 [INFO]    thermivent/Règlements — 10376 lignes — OK
+2026-04-04 13:45:27,882 [INFO]    thermivent/Règlements frn — 3688 lignes — OK
+2026-04-04 13:45:27,882 [INFO]    thermivent/Sous-familles — 57 lignes — OK
+2026-04-04 13:45:27,882 [INFO]    commune/Activités clients — 4 lignes — OK
+2026-04-04 13:45:27,882 [INFO]    commune/Clients — 945 lignes — OK
+2026-04-04 13:45:27,883 [INFO]    commune/Familles clients — 5 lignes — OK
+2026-04-04 13:45:27,883 [INFO]    commune/Familles fournisseurs — 3 lignes — OK
+2026-04-04 13:45:27,883 [INFO]    commune/Fournisseurs — 327 lignes — OK
+2026-04-04 13:45:27,883 [INFO]    commune/Régions clients — 27 lignes — OK
+2026-04-04 13:45:27,884 [INFO] 
+  17/17 tables extraites avec succès
+2026-04-04 13:45:27,884 [INFO]   EXTRACTION TERMINÉE
+
+2026-04-04 13:45:27,884 [INFO] 
+======================================================================
+2026-04-04 13:45:27,884 [INFO]                            02_TRANSFORM                        
+2026-04-04 13:45:27,885 [INFO] ======================================================================
+
+2026-04-04 13:45:27,887 [INFO] =================================================================
+2026-04-04 13:45:27,887 [INFO]   TRANSFORMATION — THERMIVENT + COMMUNE (17 tables)
+2026-04-04 13:45:27,887 [INFO]   Noms parfaitement alignés avec le script d'extraction
+2026-04-04 13:45:27,888 [INFO] =================================================================
+2026-04-04 13:45:27,892 [INFO] 
+   Transformation : [commune__Activitésclients]
+2026-04-04 13:45:27,899 [INFO]      4 lignes | 2 colonnes
+2026-04-04 13:45:27,899 [INFO]      Aucune valeur nulle restante
+2026-04-04 13:45:27,901 [INFO]      → clean_data\commune__Activitésclients.csv
+2026-04-04 13:45:27,930 [INFO] 
+   Transformation : [commune__Clients]
+2026-04-04 13:45:27,957 [INFO]     → [remise_client] 1 valeur(s) nulle(s) remplacée(s) par 0.0
+2026-04-04 13:45:27,959 [INFO]     → [plafond_credit] 1 valeur(s) nulle(s) remplacée(s) par 0.0
+2026-04-04 13:45:27,964 [INFO]      945 lignes | 19 colonnes
+2026-04-04 13:45:27,965 [WARNING]      Valeurs nulles restantes :
+ville               161
+pays                714
+payement_client       1
+echeance_client       2
+code_activite         3
+code_famille_clt      3
+code_region_clt      15
+date_creation       928
+classe_abc          136
+2026-04-04 13:45:27,978 [INFO]      → clean_data\commune__Clients.csv
+2026-04-04 13:45:27,998 [INFO] 
+   Transformation : [commune__Famillesclients]
+2026-04-04 13:45:28,005 [INFO]      5 lignes | 2 colonnes
+2026-04-04 13:45:28,006 [WARNING]      Valeurs nulles restantes :
+famille    2
+2026-04-04 13:45:28,009 [INFO]      → clean_data\commune__Famillesclients.csv
+2026-04-04 13:45:28,012 [INFO] 
+   Transformation : [commune__Famillesfournisseurs]
+2026-04-04 13:45:28,016 [INFO]      3 lignes | 2 colonnes
+2026-04-04 13:45:28,016 [INFO]      Aucune valeur nulle restante
+2026-04-04 13:45:28,020 [INFO]      → clean_data\commune__Famillesfournisseurs.csv
+2026-04-04 13:45:28,046 [INFO] 
+   Transformation : [commune__Fournisseurs]
+2026-04-04 13:45:28,057 [INFO]      327 lignes | 5 colonnes
+2026-04-04 13:45:28,058 [WARNING]      Valeurs nulles restantes :
+produits             12
+pays                210
+code_famille_frn      1
+2026-04-04 13:45:28,062 [INFO]      → clean_data\commune__Fournisseurs.csv
+2026-04-04 13:45:28,065 [INFO] 
+   Transformation : [commune__Régionsclients]
+2026-04-04 13:45:28,071 [INFO]      27 lignes | 2 colonnes
+2026-04-04 13:45:28,071 [INFO]      Aucune valeur nulle restante
+2026-04-04 13:45:28,074 [INFO]      → clean_data\commune__Régionsclients.csv
+2026-04-04 13:45:28,119 [INFO] 
+   Transformation : [thermivent__Articles]
+2026-04-04 13:45:28,167 [INFO]     → [prix_vente_ht] 2085 valeur(s) nulle(s) remplacée(s) par 0.0
+2026-04-04 13:45:28,168 [INFO]     → [prix_revient] 1 valeur(s) nulle(s) remplacée(s) par 0.0
+2026-04-04 13:45:28,169 [INFO]     → [prix_standard] 917 valeur(s) nulle(s) remplacée(s) par 0.0
+2026-04-04 13:45:28,174 [INFO]      4340 lignes | 18 colonnes
+2026-04-04 13:45:28,174 [WARNING]      Valeurs nulles restantes :
+code_sous_famille       9
+unite                  18
+emplacement           892
+type_gamme           2782
+code_frn             2264
+2026-04-04 13:45:28,212 [INFO]      → clean_data\thermivent__Articles.csv
+2026-04-04 13:45:28,231 [INFO] 
+   Transformation : [thermivent__Familles]
+2026-04-04 13:45:28,238 [WARNING]      [thermivent__Familles] 1 doublon(s) supprimé(s)
+2026-04-04 13:45:28,239 [INFO]      201 lignes | 3 colonnes
+2026-04-04 13:45:28,240 [WARNING]      Valeurs nulles restantes :
+ns    149
+2026-04-04 13:45:28,243 [INFO]      → clean_data\thermivent__Familles.csv
+2026-04-04 13:45:28,247 [INFO] 
+   Transformation : [thermivent__Modespayement]
+2026-04-04 13:45:28,253 [INFO]     → [taux_rs] 4 valeur(s) nulle(s) remplacée(s) par 0.0
+2026-04-04 13:45:28,255 [INFO]      39 lignes | 8 colonnes
+2026-04-04 13:45:28,256 [WARNING]      Valeurs nulles restantes :
+type_mouvement    22
+2026-04-04 13:45:28,258 [INFO]      → clean_data\thermivent__Modespayement.csv
+2026-04-04 13:45:28,519 [INFO] 
+   Transformation : [thermivent__Mouvements]
+2026-04-04 13:45:28,758 [INFO]     → [code_client] 17225 valeur(s) nulle(s) remplacée(s) par None
+2026-04-04 13:45:28,762 [INFO]     → [code_fournisseur] 29234 valeur(s) nulle(s) remplacée(s) par None
+2026-04-04 13:45:28,773 [INFO]      36494 lignes | 22 colonnes
+2026-04-04 13:45:28,775 [WARNING]      Valeurs nulles restantes :
+date_mouvement      23319
+code_client         17225
+code_fournisseur    29234
+type_mouvement      33923
+code_article_of     31990
+type_commande       35097
+num_faf                 1
+num_rec                 1
+num_fab                 3
+num_con                 1
+2026-04-04 13:45:29,004 [INFO]      → clean_data\thermivent__Mouvements.csv
+2026-04-04 13:45:29,648 [INFO] 
+   Transformation : [thermivent__Mouvementslignes]
+2026-04-04 13:45:29,817 [INFO]     → [qte_liv] 83 valeur(s) nulle(s) remplacée(s) par 0.0
+2026-04-04 13:45:29,818 [INFO]     → [qte_fac] 64 valeur(s) nulle(s) remplacée(s) par 0.0
+2026-04-04 13:45:29,820 [INFO]     → [qte_pro] 122 valeur(s) nulle(s) remplacée(s) par 0.0
+2026-04-04 13:45:29,823 [INFO]     → [qte_faf] 7 valeur(s) nulle(s) remplacée(s) par 0.0
+2026-04-04 13:45:29,825 [INFO]     → [remise] 359 valeur(s) nulle(s) remplacée(s) par 0.0
+2026-04-04 13:45:29,827 [INFO]     → [taux_tva] 301 valeur(s) nulle(s) remplacée(s) par 0.0
+2026-04-04 13:45:29,851 [INFO]      151595 lignes | 13 colonnes
+2026-04-04 13:45:29,852 [WARNING]      Valeurs nulles restantes :
+id_mouvement         1
+code_article       881
+prix_un           1562
+lot             150254
+2026-04-04 13:45:30,913 [INFO]      → clean_data\thermivent__Mouvementslignes.csv
+2026-04-04 13:45:30,944 [INFO] 
+   Transformation : [thermivent__Ordres]
+2026-04-04 13:45:30,963 [INFO]      1999 lignes | 6 colonnes
+2026-04-04 13:45:30,964 [WARNING]      Valeurs nulles restantes :
+date_debut      721
+code_client    1999
+2026-04-04 13:45:30,976 [INFO]      → clean_data\thermivent__Ordres.csv
+2026-04-04 13:45:30,999 [INFO] 
+   Transformation : [thermivent__Ordrescommandes]
+2026-04-04 13:45:31,011 [WARNING]      [thermivent__Ordrescommandes] 4 doublon(s) supprimé(s)
+2026-04-04 13:45:31,013 [INFO]      665 lignes | 6 colonnes
+2026-04-04 13:45:31,013 [WARNING]      Valeurs nulles restantes :
+date_cde       380
+code_client     48
+2026-04-04 13:45:31,018 [INFO]      → clean_data\thermivent__Ordrescommandes.csv
+2026-04-04 13:45:31,048 [INFO] 
+   Transformation : [thermivent__Ordreslignes]
+2026-04-04 13:45:31,056 [INFO]     → [qte] 1 valeur(s) nulle(s) remplacée(s) par 0.0
+2026-04-04 13:45:31,058 [INFO]      4791 lignes | 5 colonnes
+2026-04-04 13:45:31,059 [INFO]      Aucune valeur nulle restante
+2026-04-04 13:45:31,077 [INFO]      → clean_data\thermivent__Ordreslignes.csv
+2026-04-04 13:45:31,128 [INFO] 
+   Transformation : [thermivent__Règlements]
+2026-04-04 13:45:31,182 [INFO]     → [montant] 5 valeur(s) nulle(s) remplacée(s) par 0.0
+2026-04-04 13:45:31,186 [INFO]      10376 lignes | 7 colonnes
+2026-04-04 13:45:31,186 [WARNING]      Valeurs nulles restantes :
+date_r           6441
+mode_payement       1
+echeance         6524
+date_facture     6979
+2026-04-04 13:45:31,224 [INFO]      → clean_data\thermivent__Règlements.csv
+2026-04-04 13:45:31,280 [INFO] 
+   Transformation : [thermivent__Règlementsfrn]
+2026-04-04 13:45:31,305 [INFO]     → [montant] 2 valeur(s) nulle(s) remplacée(s) par 0.0
+2026-04-04 13:45:31,308 [INFO]      3688 lignes | 8 colonnes
+2026-04-04 13:45:31,308 [WARNING]      Valeurs nulles restantes :
+date_r           1
+mode_payement    1
+echeance         5
+2026-04-04 13:45:31,336 [INFO]      → clean_data\thermivent__Règlementsfrn.csv
+2026-04-04 13:45:31,339 [INFO] 
+   Transformation : [thermivent__Sousfamilles]
+2026-04-04 13:45:31,344 [INFO]      57 lignes | 2 colonnes
+2026-04-04 13:45:31,344 [INFO]      Aucune valeur nulle restante
+2026-04-04 13:45:31,347 [INFO]      → clean_data\thermivent__Sousfamilles.csv
+2026-04-04 13:45:31,347 [INFO] 
+=================================================================
+2026-04-04 13:45:31,348 [INFO]   TRANSFORMATION TERMINÉE — 17 OK | 0 erreur(s) | 0 ignoré(s)
+2026-04-04 13:45:31,348 [INFO] =================================================================
+
+2026-04-04 13:45:31,348 [INFO] 
+======================================================================
+2026-04-04 13:45:31,349 [INFO]                              03_LOAD                           
+2026-04-04 13:45:31,349 [INFO] ======================================================================
+
+2026-04-04 13:45:31,648 [INFO] =================================================================
+2026-04-04 13:45:31,648 [INFO]   CHARGEMENT → PostgreSQL
+2026-04-04 13:45:31,648 [INFO] =================================================================
+2026-04-04 13:45:31,807 [INFO]  Connexion PostgreSQL OK → thermivent_db
+2026-04-04 13:45:31,808 [INFO] 
+   commune__Régionsclients → public.region_clients
+2026-04-04 13:45:31,828 [INFO]     → 27 lignes lues
+2026-04-04 13:45:31,905 [INFO]      Table region_clients créée (PK: "code_region")
+2026-04-04 13:45:31,917 [INFO]      27 lignes upsertées dans region_clients
+2026-04-04 13:45:31,919 [INFO]      Vérification : 27 lignes en base
+2026-04-04 13:45:31,920 [INFO] 
+   commune__Activitésclients → public.activites_clients
+2026-04-04 13:45:31,938 [INFO]     → 4 lignes lues
+2026-04-04 13:45:31,951 [INFO]      Table activites_clients créée (PK: "code_activite")
+2026-04-04 13:45:31,958 [INFO]      4 lignes upsertées dans activites_clients
+2026-04-04 13:45:31,959 [INFO]      Vérification : 4 lignes en base
+2026-04-04 13:45:31,960 [INFO] 
+   commune__Famillesclients → public.familles_clients
+2026-04-04 13:45:31,979 [INFO]     → 5 lignes lues
+2026-04-04 13:45:31,994 [INFO]      Table familles_clients créée (PK: "code_famille_clt")
+2026-04-04 13:45:32,000 [INFO]      5 lignes upsertées dans familles_clients
+2026-04-04 13:45:32,001 [INFO]      Vérification : 5 lignes en base
+2026-04-04 13:45:32,002 [INFO] 
+   commune__Famillesfournisseurs → public.familles_fournisseurs
+2026-04-04 13:45:32,019 [INFO]     → 3 lignes lues
+2026-04-04 13:45:32,030 [INFO]      Table familles_fournisseurs créée (PK: "code_famille_frn")
+2026-04-04 13:45:32,036 [INFO]      3 lignes upsertées dans familles_fournisseurs
+2026-04-04 13:45:32,038 [INFO]      Vérification : 3 lignes en base
+2026-04-04 13:45:32,038 [INFO] 
+   thermivent__Familles → public.famille_articles
+2026-04-04 13:45:32,060 [INFO]     → 201 lignes lues
+2026-04-04 13:45:32,100 [INFO]      Table famille_articles créée (PK: "code_famille")
+2026-04-04 13:45:32,164 [INFO]      201 lignes upsertées dans famille_articles
+2026-04-04 13:45:32,166 [INFO]      Vérification : 201 lignes en base
+2026-04-04 13:45:32,166 [INFO] 
+   thermivent__Sousfamilles → public.sous_famille
+2026-04-04 13:45:32,185 [INFO]     → 57 lignes lues
+2026-04-04 13:45:32,208 [INFO]      Table sous_famille créée (PK: "code_sous_famille")
+2026-04-04 13:45:32,226 [INFO]      57 lignes upsertées dans sous_famille
+2026-04-04 13:45:32,228 [INFO]      Vérification : 57 lignes en base
+2026-04-04 13:45:32,229 [INFO] 
+   thermivent__Modespayement → public.mode_payement
+2026-04-04 13:45:32,250 [INFO]     → 39 lignes lues
+2026-04-04 13:45:32,272 [INFO]      Table mode_payement créée (PK: "id_mode_payement")
+2026-04-04 13:45:32,293 [INFO]      39 lignes upsertées dans mode_payement
+2026-04-04 13:45:32,295 [INFO]      Vérification : 39 lignes en base
+2026-04-04 13:45:32,295 [INFO] 
+   commune__Clients → public.clients
+2026-04-04 13:45:32,330 [INFO]     → 945 lignes lues
+2026-04-04 13:45:32,372 [INFO]      Table clients créée (PK: "code_client")
+2026-04-04 13:45:32,748 [INFO]      945 lignes upsertées dans clients
+2026-04-04 13:45:32,749 [INFO]      Vérification : 945 lignes en base
+2026-04-04 13:45:32,750 [INFO] 
+   commune__Fournisseurs → public.fournisseurs
+2026-04-04 13:45:32,776 [INFO]     → 327 lignes lues
+2026-04-04 13:45:32,799 [INFO]      Table fournisseurs créée (PK: "code_frn")
+2026-04-04 13:45:32,895 [INFO]      327 lignes upsertées dans fournisseurs
+2026-04-04 13:45:32,897 [INFO]      Vérification : 327 lignes en base
+2026-04-04 13:45:32,897 [INFO] 
+   thermivent__Articles → public.articles
+2026-04-04 13:45:32,981 [INFO]     → 4340 lignes lues
+2026-04-04 13:45:33,022 [INFO]      Table articles créée (PK: "code_article")
+2026-04-04 13:45:34,717 [INFO]      4340 lignes upsertées dans articles
+2026-04-04 13:45:34,720 [INFO]      Vérification : 4340 lignes en base
+2026-04-04 13:45:34,721 [INFO] 
+   thermivent__Mouvements → public.mouvement
+2026-04-04 13:45:34,880 [INFO]     → 36494 lignes lues
+2026-04-04 13:45:34,936 [INFO]      Table mouvement créée (PK: "id_mouvement")
+2026-04-04 13:45:50,480 [INFO]      36494 lignes upsertées dans mouvement
+2026-04-04 13:45:50,486 [INFO]      Vérification : 36494 lignes en base
+2026-04-04 13:45:50,487 [INFO] 
+   thermivent__Mouvementslignes → public.mouvement_ligne
+2026-04-04 13:45:50,763 [INFO]     → 151595 lignes lues
+2026-04-04 13:45:50,823 [INFO]      Table mouvement_ligne créée (PK: "id_mouvement_ligne")
+2026-04-04 13:46:39,993 [INFO]      151595 lignes upsertées dans mouvement_ligne
+2026-04-04 13:46:40,012 [INFO]      Vérification : 151595 lignes en base
+2026-04-04 13:46:40,015 [INFO] 
+   thermivent__Ordres → public.ordres
+2026-04-04 13:46:40,045 [INFO]     → 1999 lignes lues
+2026-04-04 13:46:40,097 [INFO]      Table ordres créée (PK: "id_ordres")
+2026-04-04 13:46:40,610 [INFO]      1999 lignes upsertées dans ordres
+2026-04-04 13:46:40,612 [INFO]      Vérification : 1999 lignes en base
+2026-04-04 13:46:40,613 [INFO] 
+   thermivent__Ordreslignes → public.ordres_ligne
+2026-04-04 13:46:40,644 [INFO]     → 4791 lignes lues
+2026-04-04 13:46:40,678 [INFO]      Table ordres_ligne créée (PK: "id_ordre_ligne")
+2026-04-04 13:46:41,988 [INFO]      4791 lignes upsertées dans ordres_ligne
+2026-04-04 13:46:41,989 [INFO]      Vérification : 4791 lignes en base
+2026-04-04 13:46:41,990 [INFO] 
+   thermivent__Ordrescommandes → public.ordres_commandes
+2026-04-04 13:46:42,024 [INFO]     → 665 lignes lues
+2026-04-04 13:46:42,096 [INFO]      Table ordres_commandes créée (PK: "id_cde")
+2026-04-04 13:46:42,283 [INFO]      665 lignes upsertées dans ordres_commandes
+2026-04-04 13:46:42,284 [INFO]      Vérification : 665 lignes en base
+2026-04-04 13:46:42,285 [INFO] 
+   thermivent__Règlements → public.reglement_client
+2026-04-04 13:46:42,353 [INFO]     → 10376 lignes lues
+2026-04-04 13:46:42,398 [INFO]      Table reglement_client créée (PK: "id_reglement_clt")
+2026-04-04 13:46:45,322 [INFO]      10376 lignes upsertées dans reglement_client
+2026-04-04 13:46:45,325 [INFO]      Vérification : 10376 lignes en base
+2026-04-04 13:46:45,326 [INFO] 
+   thermivent__Règlementsfrn → public.reglement_fournisseur
+2026-04-04 13:46:45,363 [INFO]     → 3688 lignes lues
+2026-04-04 13:46:45,444 [INFO]      Table reglement_fournisseur créée (PK: "id_reglement_frn")
+2026-04-04 13:46:46,503 [INFO]      3688 lignes upsertées dans reglement_fournisseur
+2026-04-04 13:46:46,505 [INFO]      Vérification : 3688 lignes en base
+2026-04-04 13:46:46,505 [INFO] 
+=================================================================
+2026-04-04 13:46:46,506 [INFO]   RÉSUMÉ CHARGEMENT
+2026-04-04 13:46:46,506 [INFO] =================================================================
+2026-04-04 13:46:46,506 [INFO]    region_clients                      | OK
+2026-04-04 13:46:46,506 [INFO]    activites_clients                   | OK
+2026-04-04 13:46:46,507 [INFO]    familles_clients                    | OK
+2026-04-04 13:46:46,507 [INFO]    familles_fournisseurs               | OK
+2026-04-04 13:46:46,507 [INFO]    famille_articles                    | OK
+2026-04-04 13:46:46,507 [INFO]    sous_famille                        | OK
+2026-04-04 13:46:46,508 [INFO]    mode_payement                       | OK
+2026-04-04 13:46:46,508 [INFO]    clients                             | OK
+2026-04-04 13:46:46,508 [INFO]    fournisseurs                        | OK
+2026-04-04 13:46:46,509 [INFO]    articles                            | OK
+2026-04-04 13:46:46,509 [INFO]    mouvement                           | OK
+2026-04-04 13:46:46,509 [INFO]    mouvement_ligne                     | OK
+2026-04-04 13:46:46,509 [INFO]    ordres                              | OK
+2026-04-04 13:46:46,510 [INFO]    ordres_ligne                        | OK
+2026-04-04 13:46:46,510 [INFO]    ordres_commandes                    | OK
+2026-04-04 13:46:46,510 [INFO]    reglement_client                    | OK
+2026-04-04 13:46:46,510 [INFO]    reglement_fournisseur               | OK
+2026-04-04 13:46:46,511 [INFO] 
+  Total : 17 succès, 0 erreur(s)
+2026-04-04 13:46:46,511 [INFO]   CHARGEMENT TERMINÉ
+
+2026-04-04 13:46:46,512 [INFO] 
+======================================================================
+2026-04-04 13:46:46,512 [INFO]  Pipeline ETL terminé avec succès !
+2026-04-04 13:46:46,512 [INFO] ======================================================================

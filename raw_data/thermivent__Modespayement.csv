@@ -1,0 +1,40 @@
+﻿N°,Mode payement,RS,Taux RS,Banque,Agence,Compte 1,Compte 2,Compte 3,Compte 4,Montant H,Montant G,Lettres1 H,Lettres1 G,Lettres2 H,Lettres2 G,Bénéficiaire H,Bénéficiaire G,Ville H,Ville G,Date H,Date G,Compte Fin Frn,Compte Fin Clt,Journal Fin Frn,Journal Fin Clt,Type Mouvement,Texte ordre de virement,Code banque,FClient,RAchat,RVente
+1,ESPECE,False,,,,,,,,,,,,,,,,,,,,54000000,54000000,JC,JC,Espèces,,,True,True,True
+2,CHEQUE,False,0.000,,,,,,,34.0,160.0,45.0,90.0,53.0,35.0,59.0,60.0,85.0,75.0,85.0,99.0,53210000,53120000,JB,JC,Chèque,,,True,True,True
+3,TRAITE,False,,,,,,,,,,,,,,,,,,,,40300000,41300000,JE,JE,Traite,,,True,True,True
+4,VIREMENT BANCAIRE,False,,,,,,,,,,,,,,,,,,,,53210000,53210000,JB,JB,Virement,,,True,True,True
+5,RS 5%,False,5.000,,,,,,,,,,,,,,,,,,,43220000,43410000,OD,OD,Retenue à la source,,,False,False,False
+6,RETENUE TVA,False,,,,,,,,,,,,,,,,,,,,43665000,43665000,OD,OD,Retenue à la source,,,False,False,True
+9,"RS 1,5%",True,1.500,,,,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,43220000,43410000,OD,OD,Retenue à la source,,,False,True,False
+10,RS 15%,False,15.000,,,,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,43220000,43410000,OD,OD,Retenue à la source,,,False,False,False
+11,"RS 0,5%",False,0.500,,,,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,43220000,43410000,OD,OD,Retenue à la source,,,False,False,False
+14,HABITUEL,False,0.000,,,,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,False,False,False
+15,50% A LA COMMANDE - 50% A LA LIVRAISON,False,0.000,,,,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,False,False,False
+16,ESPECE / CHEQUE CERTIFIE,False,0.000,,,,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,False,False,False
+18,AU COMPTANT A L'ENLEVEMENT,False,0.000,,,,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,,,False,False,False
+19,SOLDE INITIAL,False,0.000,,,,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,JC,Autres,,,False,True,False
+20,CHEQUE CERTIFIE,False,0.000,,,,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,53120000,,JC,,,,False,False,False
+21,CHEQUE A LA RECEPTION DE LA FACTURE,False,0.000,,,,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,53120000,,JC,,,0.0,False,False,False
+22,VIREMENT BANCAIRE A LA RECEPTION DE LA FACTURE,False,0.000,,,,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,,0.0,False,False,False
+25,RS 1%,True,1.000,,,,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,43220000,43410000,OD,OD,Retenue à la source,,0.0,False,True,True
+26,RS 3%,True,3.000,,,,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,43220000,43410000,OD,OD,Retenue à la source,,0.0,False,True,True
+27,RS 10%,True,10.000,,,,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,43220000,43410000,OD,OD,Retenue à la source,,0.0,False,True,True
+28,CHEQUE A L'ENLEVEMENT,False,0.000,,,,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,53120000,,JC,,,0.0,False,False,False
+29,VIREMENT BANCAIRE AVANT EXPEDITION,False,0.000,,,,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,,0.0,False,False,False
+30,TRAITE A LA RECEPTION DE LA FACTURE,False,0.000,,,,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,,0.0,False,False,False
+31,AVANCE,False,0.000,,,,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,41900000,,JC,,,0.0,False,False,False
+32,AVOIR,False,0.000,,,,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,54000000,,JC,Autres,,0.0,False,False,False
+33,TRAITE 30 JOURS FIN DU MOIS,False,0.000,,,,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,,0.0,False,False,False
+34,CHEQUE A 60 JOURS DATE FACTURE,False,0.000,,,,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,,0.0,False,False,False
+35,AVIS DE DEBIT,False,0.000,,,,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,53210000,,JB,,Autres,,0.0,False,True,False
+36,TRAITE 60 JOURS DATE FACTURE,False,0.000,,,,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,,0.0,False,False,False
+37,30% A LA COMMANDE - 70% A LA LIVRAISON,False,0.000,,,,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,,0.0,False,False,False
+38,SUBVENTION,False,0.000,,,,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14510000,,OD,,Autres,,0.0,False,True,False
+39,CARTE BANCAIRE,False,0.000,,,,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,53210000,,JB,,Autres,,0.0,False,True,False
+40,TRAITE 90 JOURS DATE FACTURE,False,0.000,,,,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,,0.0,False,False,False
+41,TRAITE A L'ENLEVEMENT,False,0.000,,,,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,,0.0,False,False,False
+42,VIREMENT BANCAIRE AVANT ENLEVEMENT,False,0.000,,,,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,,0.0,False,False,False
+43,50% A LA COMMANDE - 50% AVANT ENLEVEMENT,False,0.000,,,,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,,0.0,False,False,False
+44,COMPTANT AVANT ENLEVEMENT,False,0.000,,,,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,,0.0,False,False,False
+45,CHEQUE AVOIR,False,0.000,,,,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,53210000,,JB,,,0.0,False,False,True
+46,PAIEMENT ANTICIPE,False,0.000,,,,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,,,,0.0,False,False,False

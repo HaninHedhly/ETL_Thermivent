@@ -1,0 +1,40 @@
+﻿id_mode_payement,mode_payement,type_mouvement,taux_rs,rs,rachat,fclient,rvente
+1,ESPECE,Espèces,0.0,False,True,True,True
+2,CHEQUE,Chèque,0.0,False,True,True,True
+3,TRAITE,Traite,0.0,False,True,True,True
+4,VIREMENT BANCAIRE,Virement,0.0,False,True,True,True
+5,RS 5%,Retenue à la source,5.0,False,False,False,False
+6,RETENUE TVA,Retenue à la source,0.0,False,False,False,True
+9,"RS 1,5%",Retenue à la source,1.5,True,True,False,False
+10,RS 15%,Retenue à la source,15.0,False,False,False,False
+11,"RS 0,5%",Retenue à la source,0.5,False,False,False,False
+14,HABITUEL,,0.0,False,False,False,False
+15,50% A LA COMMANDE - 50% A LA LIVRAISON,,0.0,False,False,False,False
+16,ESPECE / CHEQUE CERTIFIE,,0.0,False,False,False,False
+18,AU COMPTANT A L'ENLEVEMENT,,0.0,False,False,False,False
+19,SOLDE INITIAL,Autres,0.0,False,True,False,False
+20,CHEQUE CERTIFIE,,0.0,False,False,False,False
+21,CHEQUE A LA RECEPTION DE LA FACTURE,,0.0,False,False,False,False
+22,VIREMENT BANCAIRE A LA RECEPTION DE LA FACTURE,,0.0,False,False,False,False
+25,RS 1%,Retenue à la source,1.0,True,True,False,True
+26,RS 3%,Retenue à la source,3.0,True,True,False,True
+27,RS 10%,Retenue à la source,10.0,True,True,False,True
+28,CHEQUE A L'ENLEVEMENT,,0.0,False,False,False,False
+29,VIREMENT BANCAIRE AVANT EXPEDITION,,0.0,False,False,False,False
+30,TRAITE A LA RECEPTION DE LA FACTURE,,0.0,False,False,False,False
+31,AVANCE,,0.0,False,False,False,False
+32,AVOIR,Autres,0.0,False,False,False,False
+33,TRAITE 30 JOURS FIN DU MOIS,,0.0,False,False,False,False
+34,CHEQUE A 60 JOURS DATE FACTURE,,0.0,False,False,False,False
+35,AVIS DE DEBIT,Autres,0.0,False,True,False,False
+36,TRAITE 60 JOURS DATE FACTURE,,0.0,False,False,False,False
+37,30% A LA COMMANDE - 70% A LA LIVRAISON,,0.0,False,False,False,False
+38,SUBVENTION,Autres,0.0,False,True,False,False
+39,CARTE BANCAIRE,Autres,0.0,False,True,False,False
+40,TRAITE 90 JOURS DATE FACTURE,,0.0,False,False,False,False
+41,TRAITE A L'ENLEVEMENT,,0.0,False,False,False,False
+42,VIREMENT BANCAIRE AVANT ENLEVEMENT,,0.0,False,False,False,False
+43,50% A LA COMMANDE - 50% AVANT ENLEVEMENT,,0.0,False,False,False,False
+44,COMPTANT AVANT ENLEVEMENT,,0.0,False,False,False,False
+45,CHEQUE AVOIR,,0.0,False,False,False,True
+46,PAIEMENT ANTICIPE,,0.0,False,False,False,False
